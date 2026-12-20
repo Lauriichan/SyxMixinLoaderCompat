@@ -1,0 +1,6 @@
+accessWidener v2 named
+
+accessible class world/battle/Resolver
+accessible class world/battle/Side
+accessible method world/battle/Side$SideUnit r ()Lworld/map/regions/Region;
+accessible method world/battle/BattleListener notify (Lworld/battle/Side;Lworld/map/regions/Region;)V

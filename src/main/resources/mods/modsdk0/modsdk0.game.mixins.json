@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "me.lauriichan.songsofsyx.mixinloader.compat.modsdkv0.gamemixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"AmbianceMixin",
+		"ErrorsAccessor",
+		"ErrorsMixin",
+		"JsonMixin",
+		"WeatherThingMixin"
+	],
+	"target": "PREINIT"
+}

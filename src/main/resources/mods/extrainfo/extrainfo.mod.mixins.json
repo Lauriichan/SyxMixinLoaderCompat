@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "me.lauriichan.songsofsyx.mixinloader.compat.extrainfo.modmixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"UICustomIconsRedirectMixin",
+		"UILogisticsTable1Mixin",
+		"UILogisticsTable2Mixin"
+	],
+	"target": "INIT"
+}

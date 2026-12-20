@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "me.lauriichan.songsofsyx.mixinloader.compat.modsdkv0.modmixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"AbstractModSdkScriptMixin",
+		"I18nMessageBundleMixin",
+		"ResourceServiceMixin"
+	],
+	"target": "INIT"
+}

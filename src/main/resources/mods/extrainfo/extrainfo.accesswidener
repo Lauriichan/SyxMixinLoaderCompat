@@ -1,0 +1,8 @@
+accessWidener v2 named
+
+accessible field game/GameSpeed actualSpeed D
+accessible class settlement/room/food/farm/FarmInstance
+accessible method settlement/room/food/farm/Util <init> ()V
+accessible class view/sett/ToolDefault
+accessible field view/sett/ui/room/UIRoomModule$UIRoomModuleImp blueprint Lsettlement/room/main/RoomBlueprintIns;
+accessible method view/sett/ui/room/ModuleIndustry g (Lutil/data/GETTER;)Lsettlement/room/industry/module/ROOM_PRODUCER_INSTANCE;

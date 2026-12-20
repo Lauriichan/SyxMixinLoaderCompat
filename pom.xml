@@ -144,6 +144,9 @@
 						</goals>
 						<configuration>
 							<gameDataDirectory>${app.data}/songsofsyx</gameDataDirectory>
+							<steam>
+								<fileId>3860044219</fileId>
+							</steam>
 						</configuration>
 					</execution>
 				</executions>

@@ -6,6 +6,8 @@ That's all it does, there is nothing else.
 
 You can use it as an example on how to work with the SyxMixinLoader though :)
 
+Requires [SyxMixinLoader](https://github.com/Lauriichan/SyxMixinLoader) to be installed
+
 ### DISCLAIMER
 
 This mod is maintained using LLMs.

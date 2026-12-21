@@ -18,12 +18,12 @@ public abstract class ErrorsMixin {
     private static ERROR_HANDLER h;
 
     @Unique
-    private static void setHandler(ERROR_HANDLER handler) {
+    public static void setHandler(ERROR_HANDLER handler) {
         h = handler;
     }
 
     @Unique
-    private static void forceDump(String message) {
+    public static void forceDump(String message) {
         if (h != null) {
             h.handle(new RuntimeException(message), message);
         }

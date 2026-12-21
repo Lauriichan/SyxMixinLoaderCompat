@@ -13,11 +13,10 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import snake2d.util.datatypes.Coo;
 import util.gui.misc.GBox;
 import view.sett.MaintHover;
-import view.sett.ToolDefault;
 import view.subview.GameWindow;
 
 @OnlyIf(mod = @Mod(CompatConstant.EXTRA_INFO_ID))
-@Mixin(value = ToolDefault.class, remap = false)
+@Mixin(targets = "view.sett.ToolDefault", remap = false)
 public abstract class ToolDefaultMixin {
 
     @Shadow

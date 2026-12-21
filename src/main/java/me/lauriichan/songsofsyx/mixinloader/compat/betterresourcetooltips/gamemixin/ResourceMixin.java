@@ -16,6 +16,10 @@ import util.gui.misc.GBox;
 import util.info.GFORMAT;
 import view.keyboard.KEYS;
 
+/**
+ * Replaces Better Resource Tooltips' vanilla class override of {@link RESOURCE}:
+ * injects production, consumption, daily net, and capacity reports into {@code hoverDetailed}.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.BETTER_RESOURCE_TOOLTIPS_ID))
 @Mixin(value = RESOURCE.class, remap = false)
 public abstract class ResourceMixin {

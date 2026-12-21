@@ -15,6 +15,10 @@ import snake2d.util.gui.GUI_BOX;
 import util.data.GETTER;
 import util.text.Dic;
 
+/**
+ * Replaces Better Resource Tooltips' vanilla class override of {@code view.ui.goods.UIGoods$Entry}:
+ * delegates resource hover tooltips to {@code RESOURCE.hoverDetailed}.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.BETTER_RESOURCE_TOOLTIPS_ID))
 @Mixin(targets = "view.ui.goods.UIGoods$Entry", remap = false)
 public abstract class UIGoodsEntryMixin {

@@ -16,6 +16,11 @@ import java.io.IOException;
 import java.lang.reflect.Constructor;
 import java.lang.reflect.InvocationTargetException;
 
+/**
+ * Replaces Extra Info's vanilla class override of {@link UI}:
+ * instantiates {@link CustomIcons} in place of {@link Icons} (preserving {@code IOException} so
+ * {@code Initer.get} rebuilds the sprite cache when new custom icons are added) and stores it in {@link ExtraInfoUI}.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.EXTRA_INFO_ID))
 @Mixin(value = UI.class, remap = false)
 public abstract class UIMixin {

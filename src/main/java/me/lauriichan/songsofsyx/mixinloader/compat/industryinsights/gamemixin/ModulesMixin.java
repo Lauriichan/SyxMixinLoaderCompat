@@ -11,6 +11,10 @@ import snake2d.util.sets.LISTE;
 import thalassicus.industryInsights.ThalIndustryInsightsModule;
 import view.sett.ui.room.UIRoomModule;
 
+/**
+ * Replaces Industry Insights' vanilla class override of {@code view.sett.ui.room.Modules}:
+ * appends {@link ThalIndustryInsightsModule} after {@code RoomBlueprint.appendView}.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.INDUSTRY_INSIGHTS_ID))
 @Mixin(targets = "view.sett.ui.room.Modules", remap = false)
 public abstract class ModulesMixin {

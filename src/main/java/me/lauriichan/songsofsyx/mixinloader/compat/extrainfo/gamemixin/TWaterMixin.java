@@ -14,6 +14,10 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import settlement.tilemap.terrain.TWater;
 import snake2d.util.sets.Bitsmap2D;
 
+/**
+ * Replaces Extra Info's vanilla class override of {@link TWater}:
+ * registers the 16 fish-amount debug placers on {@code IDebugPanelSett}.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.EXTRA_INFO_ID))
 @Mixin(value = TWater.class, remap = false)
 public abstract class TWaterMixin {

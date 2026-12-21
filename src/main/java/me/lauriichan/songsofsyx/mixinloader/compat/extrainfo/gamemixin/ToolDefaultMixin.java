@@ -15,6 +15,10 @@ import util.gui.misc.GBox;
 import view.sett.MaintHover;
 import view.subview.GameWindow;
 
+/**
+ * Replaces Extra Info's vanilla class override of {@code view.sett.ToolDefault}:
+ * appends maintenance drag-selection info via {@link MaintHover} to the default tool hover box.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.EXTRA_INFO_ID))
 @Mixin(targets = "view.sett.ToolDefault", remap = false)
 public abstract class ToolDefaultMixin {

@@ -31,6 +31,11 @@ import view.tool.PlacableMulti;
 
 import static view.sett.ui.room.ProfitCalc.*;
 
+/**
+ * Non-mixin helper holding anonymous inner classes (UI panels, stats, debug placers) for Extra Info
+ * mixins, because Mixin renames anonymous classes inside {@code @Mixin} types to {@code $Anonymous$<hash>}
+ * which cannot be loaded by MixinLoader's agent transformer.
+ */
 public final class ExtraInfoHelpers {
 
     private static final CharSequence EXTRA_PROFIT_1 = "Yesterday's Profit";

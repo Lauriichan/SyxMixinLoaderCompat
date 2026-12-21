@@ -14,6 +14,10 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import settlement.main.SETT;
 import settlement.recipe.Recipe;
 
+/**
+ * Replaces Balanced Economy's vanilla class override of {@link NPCRes}:
+ * scales NPC manpower rates by 0.5 and uses the vanilla 0-arg {@code manpowerTotal()} for base prices.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.BALANCED_ECONOMY_ID))
 @Mixin(value = NPCRes.class, remap = false)
 public abstract class NPCResMixin {

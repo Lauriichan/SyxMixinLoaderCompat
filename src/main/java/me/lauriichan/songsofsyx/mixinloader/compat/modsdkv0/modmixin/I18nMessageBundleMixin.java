@@ -16,6 +16,10 @@ import java.util.MissingResourceException;
 import java.util.ResourceBundle;
 import java.util.Set;
 
+/**
+ * Fixes cross-mod {@link ResourceBundle} loading in {@link I18nMessageBundle}:
+ * falls back to caller and active mod ClassLoaders so dependent mods (e.g. More Options) can load their bundles.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.MODSDK_ID))
 @Mixin(value = I18nMessageBundle.class, remap = false)
 public abstract class I18nMessageBundleMixin {

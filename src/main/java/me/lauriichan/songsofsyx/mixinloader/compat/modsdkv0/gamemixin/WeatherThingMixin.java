@@ -11,6 +11,10 @@ import me.lauriichan.songsofsyx.mixin.api.annotation.OnlyIf;
 import me.lauriichan.songsofsyx.mixinloader.compat.CompatConstant;
 import settlement.weather.WeatherThing;
 
+/**
+ * Replaces Mod SDK V0's vanilla class override of {@code settlement.weather.WeatherThing}:
+ * allows Mod SDK / More Options to override weather values without replacing the vanilla class.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.MODSDK_ID))
 @Mixin(value = WeatherThing.class, remap = false)
 public abstract class WeatherThingMixin {

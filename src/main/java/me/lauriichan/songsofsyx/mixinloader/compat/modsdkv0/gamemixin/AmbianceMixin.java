@@ -11,6 +11,10 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
+/**
+ * Replaces Mod SDK V0's vanilla class override of {@link Ambiance}:
+ * adds {@code setGainLimit(double)} and clamps {@code gain()} to that limit.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.MODSDK_ID))
 @Mixin(value = Ambiance.class, remap = false)
 public abstract class AmbianceMixin {

@@ -15,6 +15,10 @@ import settlement.recipe.RecipeInput;
 import settlement.recipe.RecipeRatesVanilla;
 import thalassicus.util.ThalTechGating;
 
+/**
+ * Replaces Balanced Economy's vanilla class override of {@link RecipeRatesVanilla}:
+ * applies the processing margin (1.5x) and tech-gating innovation multiplier via {@link ThalTechGating}.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.BALANCED_ECONOMY_ID))
 @Mixin(value = RecipeRatesVanilla.class, remap = false)
 public abstract class RecipeRatesVanillaMixin {

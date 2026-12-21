@@ -14,6 +14,10 @@ import snake2d.util.gui.GuiSection;
 import util.data.GETTER;
 import util.gui.misc.GGrid;
 
+/**
+ * Replaces Extra Info's vanilla class override of {@code settlement.room.food.farm.Gui}:
+ * appends yesterday's profit, value added, and profit-per-person panels to farm room panels.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.EXTRA_INFO_ID))
 @Mixin(targets = "settlement.room.food.farm.Gui", remap = false)
 public abstract class FarmGuiMixin {

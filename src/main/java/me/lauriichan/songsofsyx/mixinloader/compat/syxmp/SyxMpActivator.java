@@ -21,6 +21,11 @@ import java.util.logging.Level;
 import java.util.logging.LogRecord;
 import java.util.logging.Logger;
 
+/**
+ * Boots SyxMP's ASM agent through MixinLoader's {@link Instrumentation} instead of SyxMP's own
+ * {@code -javaagent} launcher, supplies the active game version from {@link ModManager}, and
+ * forwards JNA's JUL logs to SyxMP's mod logger.
+ */
 @AutoRegister
 public final class SyxMpActivator implements IMixinActivator {
 

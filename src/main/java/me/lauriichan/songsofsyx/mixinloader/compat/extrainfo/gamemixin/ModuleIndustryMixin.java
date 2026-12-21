@@ -13,6 +13,10 @@ import settlement.room.main.RoomInstance;
 import snake2d.util.gui.GuiSection;
 import util.data.GETTER;
 
+/**
+ * Replaces Extra Info's vanilla class override of {@code view.sett.ui.room.ModuleIndustry$I}:
+ * appends yesterday's profit, value added, and profit-per-person panels to industry room panels.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.EXTRA_INFO_ID))
 @Mixin(targets = "view.sett.ui.room.ModuleIndustry$I", remap = false)
 public abstract class ModuleIndustryMixin {

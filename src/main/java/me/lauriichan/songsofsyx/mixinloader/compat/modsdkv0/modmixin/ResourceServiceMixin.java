@@ -14,6 +14,10 @@ import java.io.InputStream;
 import java.util.LinkedHashSet;
 import java.util.Set;
 
+/**
+ * Fixes cross-mod resource stream loading in {@link ResourceService}:
+ * falls back to caller and active mod ClassLoaders so Mod SDK can read resources packaged in dependent mods.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.MODSDK_ID))
 @Mixin(value = ResourceService.class, remap = false)
 public abstract class ResourceServiceMixin {

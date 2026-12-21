@@ -9,6 +9,10 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 import syxmp.boot.Installer;
 
+/**
+ * Prevents SyxMP from self-installing its {@code -javaagent} or requesting a game restart,
+ * since {@code SyxMpActivator} already starts the agent through MixinLoader.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.SYXMP_ID))
 @Mixin(value = Installer.class, remap = false)
 public abstract class InstallerMixin {

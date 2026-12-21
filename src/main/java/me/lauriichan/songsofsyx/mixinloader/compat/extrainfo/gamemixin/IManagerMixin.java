@@ -29,6 +29,11 @@ import view.ui.goods.UIValues;
 import view.ui.manage.IFullView;
 import view.ui.manage.IManager;
 
+/**
+ * Replaces Extra Info's vanilla class override of {@link IManager}:
+ * registers Extra Info's UI tabs (recipes, values, logistics, maintenance, expenses, production, settings)
+ * and appends their compact buttons aligned to the top bar.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.EXTRA_INFO_ID))
 @Mixin(value = IManager.class, remap = false)
 public abstract class IManagerMixin {

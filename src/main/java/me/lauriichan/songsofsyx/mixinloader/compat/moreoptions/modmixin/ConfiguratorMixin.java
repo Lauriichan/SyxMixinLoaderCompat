@@ -9,6 +9,10 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
+/**
+ * Redirects More Options' calls to {@code Resolver.setEnemyLootMulti} and {@code Resolver.setPlayerLootMulti}
+ * into {@link MoreOptionsState}, avoiding static method injection on {@code world.battle.Resolver}.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.MORE_OPTIONS_ID))
 @Mixin(value = Configurator.class, remap = false)
 public abstract class ConfiguratorMixin {

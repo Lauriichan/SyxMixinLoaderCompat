@@ -12,6 +12,10 @@ import snake2d.util.misc.ERROR_HANDLER;
 
 import java.lang.reflect.Field;
 
+/**
+ * Redirects {@code Errors.setHandler(...)} in {@link AbstractModSdkScript#initBeforeGameCreated()}
+ * to set {@code snake2d.Errors.h} via reflection, since vanilla {@link Errors} has no {@code setHandler} method.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.MODSDK_ID))
 @Mixin(value = AbstractModSdkScript.class, remap = false)
 public abstract class AbstractModSdkScriptMixin {

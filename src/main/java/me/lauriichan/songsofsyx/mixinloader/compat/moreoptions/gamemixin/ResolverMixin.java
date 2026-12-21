@@ -15,6 +15,10 @@ import world.battle.Resolver;
 import world.battle.Side;
 import world.map.regions.Region;
 
+/**
+ * Replaces More Options' vanilla class override of {@code world.battle.Resolver}:
+ * applies the enemy/player battle loot multipliers stored in {@code MoreOptionsState}.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.MORE_OPTIONS_ID))
 @Mixin(value = Resolver.class, remap = false)
 public abstract class ResolverMixin {

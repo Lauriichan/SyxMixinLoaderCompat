@@ -9,6 +9,11 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
+/**
+ * Fixes V71.96 compatibility for Extended Boostables:
+ * {@code ModInfo.majorVersion} was renamed to {@code ModInfo.gameVersion}, so reads in
+ * {@code UpdateNotifier} and {@code StealthAlertnessConfig} are redirected to {@code gameVersion}.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.EXTENDED_BOOSTABLES_ID))
 @Mixin(
     targets = {

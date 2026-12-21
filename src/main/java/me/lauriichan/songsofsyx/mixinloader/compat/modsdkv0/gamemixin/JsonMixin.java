@@ -14,6 +14,10 @@ import java.nio.charset.Charset;
 import java.nio.file.Files;
 import java.nio.file.Path;
 
+/**
+ * Replaces Mod SDK V0's vanilla class override of {@link Json}:
+ * serves overridden JSON content from {@link ModSdkModule#gameJsonStore()} when present.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.MODSDK_ID))
 @Mixin(value = Json.class, remap = false)
 public abstract class JsonMixin {

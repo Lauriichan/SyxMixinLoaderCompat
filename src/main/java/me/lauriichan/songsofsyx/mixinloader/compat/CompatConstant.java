@@ -15,7 +15,16 @@ public final class CompatConstant {
     public static final String BALANCED_ECONOMY_ID = "thalassicus.balanced_economy";
     public static final String EXTENDED_BOOSTABLES_ID = "glorfy.extended_boostables";
 
-    public static final List<String> COMPAT_IDS = List.of(MODSDK_ID, MORE_OPTIONS_ID, BETTER_RESOURCE_TOOLTIPS_ID, EXTRA_INFO_ID, SYXMP_ID, INDUSTRY_INSIGHTS_ID, BALANCED_ECONOMY_ID, EXTENDED_BOOSTABLES_ID);
+    public static final List<String> COMPAT_IDS = List.of(new String[] {
+        MODSDK_ID,
+        MORE_OPTIONS_ID,
+        BETTER_RESOURCE_TOOLTIPS_ID,
+        EXTRA_INFO_ID,
+        SYXMP_ID,
+        INDUSTRY_INSIGHTS_ID,
+        BALANCED_ECONOMY_ID,
+        EXTENDED_BOOSTABLES_ID
+    });
 
     private CompatConstant() {
         throw new UnsupportedOperationException();

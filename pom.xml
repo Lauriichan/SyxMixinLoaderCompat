@@ -98,6 +98,13 @@
 			<scope>system</scope>
 			<systemPath>${project.basedir}/lib/BalancedEconomy.jar</systemPath>
 		</dependency>
+		<dependency>
+			<groupId>compat.mod</groupId>
+			<artifactId>extended-boostables</artifactId>
+			<version>1</version>
+			<scope>system</scope>
+			<systemPath>${project.basedir}/lib/ExtendedBoostables.jar</systemPath>
+		</dependency>
 	</dependencies>
 
 	<build>

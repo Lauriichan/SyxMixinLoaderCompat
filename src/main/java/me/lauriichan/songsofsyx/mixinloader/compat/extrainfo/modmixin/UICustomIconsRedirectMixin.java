@@ -12,6 +12,10 @@ import view.ui.goods.UIExpenses;
 import view.ui.goods.UIMaintenance;
 import view.ui.goods.UIProduction;
 
+/**
+ * Redirects Extra Info's calls to {@code UI.c_icons()} in {@link UIProduction}, {@link UIExpenses},
+ * and {@link UIMaintenance} to {@link ExtraInfoUI#cIcons()}, avoiding static method injection on {@code UI}.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.EXTRA_INFO_ID))
 @Mixin(value = { UIProduction.class, UIExpenses.class, UIMaintenance.class }, remap = false)
 public abstract class UICustomIconsRedirectMixin {

@@ -9,6 +9,10 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
+/**
+ * Redirects {@code StatsEnv.sum_res} and {@code StatsEnv.sum_emp} reads in {@code UILogistics$AddRow_table2}
+ * to {@link ExtraInfoLogistics}, avoiding static field injection on {@code StatsEnv}.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.EXTRA_INFO_ID))
 @Mixin(targets = "view.ui.goods.UILogistics$AddRow_table2", remap = false)
 public abstract class UILogisticsTable2Mixin {

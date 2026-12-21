@@ -1,5 +1,9 @@
 package me.lauriichan.songsofsyx.mixinloader.compat.moreoptions;
 
+/**
+ * Shared holder for More Options' battle loot multipliers, replacing static methods/fields
+ * that More Options originally added to {@code world.battle.Resolver}.
+ */
 public final class MoreOptionsState {
 
     private static double playerLootMulti = 1.0;

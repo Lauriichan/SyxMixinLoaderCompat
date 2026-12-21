@@ -22,6 +22,10 @@ import view.ui.economy.UITreasury;
 
 import static view.ui.goods.UIProduction.*;
 
+/**
+ * Replaces Extra Info's vanilla class override of {@code view.ui.economy.UITreasury}:
+ * adds Extra Info's additional economy/treasury breakdown info.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.EXTRA_INFO_ID))
 @Mixin(value = UITreasury.class, remap = false)
 public abstract class UITreasuryMixin {

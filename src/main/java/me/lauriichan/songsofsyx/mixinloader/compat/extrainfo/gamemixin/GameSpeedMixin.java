@@ -14,6 +14,10 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import snake2d.util.misc.CLAMP;
 
+/**
+ * Replaces Extra Info's vanilla class override of {@code game.GameSpeed}:
+ * hooks game speed state/calculations required by Extra Info.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.EXTRA_INFO_ID))
 @Mixin(value = GameSpeed.class, remap = false)
 public abstract class GameSpeedMixin {

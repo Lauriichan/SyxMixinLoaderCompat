@@ -14,6 +14,10 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 import snake2d.SPRITE_RENDERER;
 
+/**
+ * Replaces Extra Info's vanilla class override of {@code game.tourism.Review}:
+ * adds Extra Info's tourism review details without replacing the vanilla class.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.EXTRA_INFO_ID))
 @Mixin(value = Review.class, remap = false)
 public abstract class ReviewMixin {

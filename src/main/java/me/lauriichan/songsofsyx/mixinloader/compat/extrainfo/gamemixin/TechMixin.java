@@ -14,6 +14,10 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import view.ui.tech.Node_Extra;
 
+/**
+ * Replaces Extra Info's vanilla class override of {@code init.tech.TECH}:
+ * implements {@code ITechExtra} to expose Extra Info's additional tech metadata.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.EXTRA_INFO_ID))
 @Mixin(value = TECH.class, remap = false)
 public abstract class TechMixin implements ITechExtra {

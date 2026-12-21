@@ -15,6 +15,10 @@ import util.info.GFORMAT;
 
 import static java.lang.Math.round;
 
+/**
+ * Replaces Extra Info's vanilla class override of {@code view.sett.UISubjectHoverer}:
+ * appends Extra Info's extra subject/citizen details to the hover tooltip.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.EXTRA_INFO_ID))
 @Mixin(targets = "view.sett.ui.subject.UISubjectHoverer", remap = false)
 public abstract class UISubjectHovererMixin {

@@ -15,6 +15,10 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import settlement.entity.humanoid.Humanoid;
 import settlement.stats.colls.StatsEnv;
 
+/**
+ * Replaces Extra Info's vanilla class override of {@code settlement.stats.colls.StatsEnv}:
+ * populates {@code ExtraInfoLogistics} summary tables during environment stats updates.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.EXTRA_INFO_ID))
 @Mixin(value = StatsEnv.class, remap = false)
 public abstract class StatsEnvMixin {

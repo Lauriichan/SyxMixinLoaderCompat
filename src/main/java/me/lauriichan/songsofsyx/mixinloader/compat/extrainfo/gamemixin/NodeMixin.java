@@ -19,6 +19,10 @@ import snake2d.util.gui.GUI_BOX;
 import util.gui.misc.GBox;
 import view.keyboard.KEYS;
 
+/**
+ * Replaces Extra Info's vanilla class override of {@code view.ui.tech.Node}:
+ * displays Extra Info's additional tech tree node details in the hover tooltip.
+ */
 @OnlyIf(mod = @Mod(CompatConstant.EXTRA_INFO_ID))
 @Mixin(targets = "view.ui.tech.Node", remap = false)
 public abstract class NodeMixin {

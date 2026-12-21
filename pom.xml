@@ -84,6 +84,20 @@
 			<scope>system</scope>
 			<systemPath>${project.basedir}/lib/SyxMP.jar</systemPath>
 		</dependency>
+		<dependency>
+			<groupId>compat.mod</groupId>
+			<artifactId>industry-insights</artifactId>
+			<version>1</version>
+			<scope>system</scope>
+			<systemPath>${project.basedir}/lib/IndustryInsights.jar</systemPath>
+		</dependency>
+		<dependency>
+			<groupId>compat.mod</groupId>
+			<artifactId>balanced-economy</artifactId>
+			<version>1</version>
+			<scope>system</scope>
+			<systemPath>${project.basedir}/lib/BalancedEconomy.jar</systemPath>
+		</dependency>
 	</dependencies>
 
 	<build>

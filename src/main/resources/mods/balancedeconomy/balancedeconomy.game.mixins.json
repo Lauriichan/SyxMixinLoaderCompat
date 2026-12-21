@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "me.lauriichan.songsofsyx.mixinloader.compat.balancedeconomy.gamemixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"NPCResMixin",
+		"RecipeRatesVanillaMixin"
+	],
+	"target": "PREINIT"
+}

@@ -1,0 +1,10 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "me.lauriichan.songsofsyx.mixinloader.compat.industryinsights.gamemixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"ModulesMixin"
+	],
+	"target": "PREINIT"
+}
